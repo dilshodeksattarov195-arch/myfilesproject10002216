@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorfpdate",
+        "uuid": 15523080,
+        "checksum": "exakyb"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
